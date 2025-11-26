@@ -1,0 +1,11 @@
+import mongoose, { model } from "mongoose";
+
+const todoSchema = new mongoose.Schema({
+  title: { type: String, required: true },
+  description: { type: String },
+  completed: { type: Boolean, default: false },
+});
+
+const Todo = model("Todo", todoSchema);
+
+export default Todo;
